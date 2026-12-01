@@ -31,5 +31,17 @@
         "lockfile-complete": 19,
         "scanned": "2026-11-03",
         "data": "results-november-2026.json.tar.gz"
+    },
+    {
+        "label": "2026-12",
+        "pinned": 1268,
+        "partially-pinned": 1150,
+        "unpinned": 4089,
+        "locked": 72,
+        "no-actions": 3293,
+        "with-lockfile": 82,
+        "lockfile-complete": 79,
+        "scanned": "2026-12-01",
+        "data": "results-2026-12.json.tar.gz"
     }
 ]
