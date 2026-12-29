@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 )
 
 var blockedRepos = []string{
